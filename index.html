@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>😂 Surprise 😂</title>
+
+<style>
+body{
+    margin:0;
+    background:#111;
+    color:white;
+    font-family:Arial,sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+}
+button{
+    padding:15px 30px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+#msg{
+    display:none;
+    font-size:35px;
+}
+</style>
+
+</head>
+<body>
+
+<div id="start">
+<h1>😎 Click for a Surprise!</h1>
+<button onclick="playPrank()">Click Me</button>
+</div>
+
+<div id="msg">
+
+Bas prank tha!
+</div>
+
+<audio id="voice">
+<source src="voice.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playPrank(){
+    document.getElementById("start").style.display="none";
+    document.getElementById("msg").style.display="block";
+    document.getElementById("voice").play();
+}
+</script>
+
+</body>
+</html>
